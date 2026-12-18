@@ -1,0 +1,34 @@
+# College Event Management System
+
+## 1. Stakeholder Identification
+
+| Stakeholder | Role | Responsibility |
+|---|---|---|
+| Admin | System Administrator | Manages users and system activities. |
+| Student | Event Participant | Views and registers for events. |
+| Event Coordinator | Event Manager | Creates and manages events. |
+| Faculty | Event Supervisor | Approves and supervises events. |
+| College Management | Decision Maker | Monitors and approves major events. |
+| Technical Support | System Maintenance | Resolves technical issues. |
+
+## 2. User Story Creation
+
+1. As an Admin, I want to manage student accounts so that I can control user access.
+
+2. As a Student, I want to view upcoming events so that I can participate.
+
+3. As a Student, I want to register for events online so that registration becomes easier.
+
+4. As an Event Coordinator, I want to create events so that students can participate.
+
+5. As an Event Coordinator, I want to update event details so that students receive accurate information.
+
+6. As a Faculty Member, I want to approve event proposals so that authorized events can be conducted.
+
+7. As a Student, I want to check registration status so that I can confirm participation.
+
+8. As an Admin, I want to view registrations so that I can monitor participation.
+
+9. As College Management, I want to view event reports so that I can evaluate performance.
+
+10. As Technical Support, I want to monitor system errors so that problems can be resolved.
